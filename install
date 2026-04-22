@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE recipe>
+<recipe application="qbrew" version="0.4.1">
+  <title>Smalltalk</title>
+  <brewer></brewer>
+  <style>Generic Ale</style>
+  <batch quantity="5.00 gal"/>
+  <grains>
+    <grain quantity="1.00 lb" extract="1.025" color="1" type="Grain" use="Other">Generic</grain>
+  </grains>
+  <hops/>
+  <miscingredients/>
+</recipe>
